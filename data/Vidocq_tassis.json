@@ -2,60 +2,105 @@
   "schema_version": 1,
   "repo": "Vidocq/tassis",
   "branch": "main",
-  "commit_sha": "de99fa7f027ed54f903c5a0532c2af16c6179495",
-  "updated_at": "2026-10-21T13:48:18Z",
+  "commit_sha": "02d27011c81a0307ea4130c57c9c5ce0692d152c",
+  "updated_at": "2026-12-03T10:22:48Z",
   "produces": [
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-amqp",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-api",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-cdi-vauban",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-cdi-vauban-module-it",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-core",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-examples",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
+    },
+    {
+      "groupId": "io.vidocq.tassis",
+      "artifactId": "tassis-jta",
+      "version": "0.6.0-SNAPSHOT"
+    },
+    {
+      "groupId": "io.vidocq.tassis",
+      "artifactId": "tassis-jta-module-it",
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-parent",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-pool",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     },
     {
       "groupId": "io.vidocq.tassis",
       "artifactId": "tassis-server",
-      "version": "0.4.0-SNAPSHOT"
+      "version": "0.6.0-SNAPSHOT"
     }
   ],
   "consumes": [
     {
+      "groupId": "io.vidocq.mansart",
+      "artifactId": "mansart-transactions-cdi",
+      "version": "${mansart.version}",
+      "scope": "build",
+      "type": "jar"
+    },
+    {
+      "groupId": "io.vidocq.mansart",
+      "artifactId": "mansart-transactions-cdi",
+      "version": "0.6.0-SNAPSHOT",
+      "scope": "compile",
+      "type": "jar"
+    },
+    {
+      "groupId": "io.vidocq.mansart",
+      "artifactId": "mansart-transactions-core",
+      "version": "0.6.0-SNAPSHOT",
+      "scope": "compile",
+      "type": "jar"
+    },
+    {
+      "groupId": "io.vidocq.mansart",
+      "artifactId": "mansart-transactions-core",
+      "version": "",
+      "scope": "test",
+      "type": "jar"
+    },
+    {
+      "groupId": "io.vidocq.mansart",
+      "artifactId": "mansart-transactions-jdbc",
+      "version": "0.6.0-SNAPSHOT",
+      "scope": "compile",
+      "type": "jar"
+    },
+    {
       "groupId": "io.vidocq.vauban",
       "artifactId": "vauban-api",
-      "version": "0.4.0-SNAPSHOT",
+      "version": "0.6.0-SNAPSHOT",
       "scope": "compile",
       "type": "jar"
     },
@@ -69,7 +114,7 @@
     {
       "groupId": "io.vidocq.vauban",
       "artifactId": "vauban-classloader-spi",
-      "version": "0.4.0-SNAPSHOT",
+      "version": "0.6.0-SNAPSHOT",
       "scope": "compile",
       "type": "jar"
     },
@@ -90,7 +135,7 @@
     {
       "groupId": "io.vidocq.vauban",
       "artifactId": "vauban-core",
-      "version": "0.4.0-SNAPSHOT",
+      "version": "0.6.0-SNAPSHOT",
       "scope": "compile",
       "type": "jar"
     },
@@ -99,6 +144,13 @@
       "artifactId": "vauban-core",
       "version": "",
       "scope": "test",
+      "type": "jar"
+    },
+    {
+      "groupId": "io.vidocq.vauban",
+      "artifactId": "vauban-processor",
+      "version": "${vauban.version}",
+      "scope": "build",
       "type": "jar"
     }
   ]

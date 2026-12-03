@@ -1452,6 +1452,14 @@
           "scope": "compile"
         },
         {
+          "repo": "Vidocq/tassis",
+          "scope": "build"
+        },
+        {
+          "repo": "Vidocq/tassis",
+          "scope": "compile"
+        },
+        {
           "repo": "Vidocq/vidocq",
           "scope": "compile"
         }
@@ -1467,6 +1475,14 @@
         {
           "repo": "Vidocq/noether",
           "scope": "compile"
+        },
+        {
+          "repo": "Vidocq/tassis",
+          "scope": "compile"
+        },
+        {
+          "repo": "Vidocq/tassis",
+          "scope": "test"
         }
       ],
       "produced_by": "Vidocq/mansart"
@@ -1480,6 +1496,10 @@
         {
           "repo": "Vidocq/noether",
           "scope": "test"
+        },
+        {
+          "repo": "Vidocq/tassis",
+          "scope": "compile"
         },
         {
           "repo": "Vidocq/vidocq",
@@ -2307,6 +2327,14 @@
       "consumed_by": [],
       "produced_by": "Vidocq/tassis"
     },
+    "io.vidocq.tassis:tassis-jta": {
+      "consumed_by": [],
+      "produced_by": "Vidocq/tassis"
+    },
+    "io.vidocq.tassis:tassis-jta-module-it": {
+      "consumed_by": [],
+      "produced_by": "Vidocq/tassis"
+    },
     "io.vidocq.tassis:tassis-parent": {
       "consumed_by": [],
       "produced_by": "Vidocq/tassis"
@@ -2766,6 +2794,10 @@
           "scope": "build"
         },
         {
+          "repo": "Vidocq/tassis",
+          "scope": "build"
+        },
+        {
           "repo": "Vidocq/vidocq",
           "scope": "compile"
         }
@@ -2904,6 +2936,6 @@
       "produced_by": null
     }
   },
-  "generated_at": "2026-11-19T13:00:18Z",
+  "generated_at": "2026-12-03T10:22:48Z",
   "schema_version": 1
 }
